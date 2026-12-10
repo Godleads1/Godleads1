@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-labelledby="t d">
+<title id="t">How an Xspeeria trade settles</title>
+<desc id="d">Two users match at an agreed rate, both deposit into a licensed partner bank's escrow, add their own payout accounts, and the bank pays each side out. Xspeeria never holds the money.</desc>
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .reveal{opacity:0;animation:reveal .5s ease-out forwards}
+  @keyframes reveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes flow{to{stroke-dashoffset:-40}}
+  @keyframes pulse{0%,100%{opacity:.8}50%{opacity:1}}
+.wire{fill:none;stroke:#1d4059;stroke-width:2}.live{fill:none;stroke-width:2;stroke-dasharray:6 10;animation:flow 1.6s linear infinite}.step{opacity:.28;animation:step 9s linear infinite}@keyframes step{0%,22%{opacity:1}26%,100%{opacity:.28}}.vault{animation:pulse 3s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}.step{opacity:1}}</style>
+<rect width="860" height="360" rx="18" fill="#050b12"/><rect x="1" y="1" width="858" height="358" rx="17" fill="none" stroke="#1d4059"/><circle cx="30" cy="26" r="5" fill="#fb7185"/><circle cx="48" cy="26" r="5" fill="#fbbf24"/><circle cx="66" cy="26" r="5" fill="#34d399"/><text x="88" y="31" fill="#7896aa" font-size="13">xspeeria settle --trade NGN-USD --custody=none</text>
+<rect x="40" y="70" width="170" height="54" rx="10" fill="#07111b" stroke="#2dd4bf"/><text x="125.0" y="93" fill="#e6f1f7" font-size="14" font-weight="700" text-anchor="middle">USER A · LAGOS</text><text x="125.0" y="111" fill="#8aa5b7" font-size="11" text-anchor="middle">has NGN · needs USD</text>
+<rect x="650" y="70" width="170" height="54" rx="10" fill="#07111b" stroke="#38bdf8"/><text x="735.0" y="93" fill="#e6f1f7" font-size="14" font-weight="700" text-anchor="middle">USER B · NEW YORK</text><text x="735.0" y="111" fill="#8aa5b7" font-size="11" text-anchor="middle">has USD · needs NGN</text>
+<g class="vault"><rect x="320" y="150" width="220" height="54" rx="10" fill="#07111b" stroke="#fbbf24"/><text x="430.0" y="173" fill="#e6f1f7" font-size="14" font-weight="700" text-anchor="middle">PARTNER BANK ESCROW</text><text x="430.0" y="191" fill="#8aa5b7" font-size="11" text-anchor="middle">licensed · holds both legs</text></g>
+<rect x="40" y="240" width="170" height="54" rx="10" fill="#07111b" stroke="#34d399"/><text x="125.0" y="263" fill="#e6f1f7" font-size="14" font-weight="700" text-anchor="middle">A's USD ACCOUNT</text><text x="125.0" y="281" fill="#8aa5b7" font-size="11" text-anchor="middle">A's own · last 4 shown</text>
+<rect x="650" y="240" width="170" height="54" rx="10" fill="#07111b" stroke="#34d399"/><text x="735.0" y="263" fill="#e6f1f7" font-size="14" font-weight="700" text-anchor="middle">B's NGN ACCOUNT</text><text x="735.0" y="281" fill="#8aa5b7" font-size="11" text-anchor="middle">B's own · last 4 shown</text>
+<path id="match" class="wire" d="M210 90 C 360 40, 500 40, 650 90"/>
+<path class="live" d="M210 90 C 360 40, 500 40, 650 90" stroke="#a78bfa" opacity=".55"/>
+<path id="depA" class="wire" d="M125 124 C 125 170, 220 177, 320 177"/>
+<path class="live" d="M125 124 C 125 170, 220 177, 320 177" stroke="#2dd4bf" opacity=".55"/>
+<path id="depB" class="wire" d="M735 124 C 735 170, 640 177, 540 177"/>
+<path class="live" d="M735 124 C 735 170, 640 177, 540 177" stroke="#38bdf8" opacity=".55"/>
+<path id="payA" class="wire" d="M360 204 C 320 250, 260 267, 210 267"/>
+<path class="live" d="M360 204 C 320 250, 260 267, 210 267" stroke="#34d399" opacity=".55"/>
+<path id="payB" class="wire" d="M500 204 C 540 250, 600 267, 650 267"/>
+<path class="live" d="M500 204 C 540 250, 600 267, 650 267" stroke="#34d399" opacity=".55"/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.02;0.2;0.22" dur="9s" repeatCount="indefinite" calcMode="discrete"/><circle r="11" fill="#a78bfa"/><text y="4" fill="#050b12" font-size="11" font-weight="700" text-anchor="middle">rate</text><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.02;0.2;1" calcMode="linear"><mpath href="#match"/></animateMotion></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.27;0.45;0.47000000000000003" dur="9s" repeatCount="indefinite" calcMode="discrete"/><circle r="11" fill="#2dd4bf"/><text y="4" fill="#050b12" font-size="11" font-weight="700" text-anchor="middle">₦</text><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.27;0.45;1" calcMode="linear"><mpath href="#depA"/></animateMotion></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.27;0.45;0.47000000000000003" dur="9s" repeatCount="indefinite" calcMode="discrete"/><circle r="11" fill="#38bdf8"/><text y="4" fill="#050b12" font-size="11" font-weight="700" text-anchor="middle">$</text><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.27;0.45;1" calcMode="linear"><mpath href="#depB"/></animateMotion></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.77;0.95;0.97" dur="9s" repeatCount="indefinite" calcMode="discrete"/><circle r="11" fill="#34d399"/><text y="4" fill="#050b12" font-size="11" font-weight="700" text-anchor="middle">$</text><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.77;0.95;1" calcMode="linear"><mpath href="#payA"/></animateMotion></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.77;0.95;0.97" dur="9s" repeatCount="indefinite" calcMode="discrete"/><circle r="11" fill="#34d399"/><text y="4" fill="#050b12" font-size="11" font-weight="700" text-anchor="middle">₦</text><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.77;0.95;1" calcMode="linear"><mpath href="#payB"/></animateMotion></g>
+<g class="step" style="animation-delay:0.00s"><rect x="32" y="306" width="190" height="30" rx="8" fill="#07111b" stroke="#1d4059"/><text x="40" y="326" fill="#5eead4" font-size="12" font-weight="700">01</text><text x="64" y="326" fill="#c7d6e0" font-size="11">match at agreed rate</text></g>
+<g class="step" style="animation-delay:2.25s"><rect x="232" y="306" width="190" height="30" rx="8" fill="#07111b" stroke="#1d4059"/><text x="240" y="326" fill="#5eead4" font-size="12" font-weight="700">02</text><text x="264" y="326" fill="#c7d6e0" font-size="11">both sides fund escrow</text></g>
+<g class="step" style="animation-delay:4.50s"><rect x="432" y="306" width="190" height="30" rx="8" fill="#07111b" stroke="#1d4059"/><text x="440" y="326" fill="#5eead4" font-size="12" font-weight="700">03</text><text x="464" y="326" fill="#c7d6e0" font-size="11">add own payout accounts</text></g>
+<g class="step" style="animation-delay:6.75s"><rect x="632" y="306" width="190" height="30" rx="8" fill="#07111b" stroke="#1d4059"/><text x="640" y="326" fill="#5eead4" font-size="12" font-weight="700">04</text><text x="664" y="326" fill="#c7d6e0" font-size="11">bank pays both sides</text></g>
+<rect x="40" y="240" width="170" height="54" rx="10" fill="none" stroke="#34d399" stroke-width="3" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.5;.6;.72;1" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="650" y="240" width="170" height="54" rx="10" fill="none" stroke="#34d399" stroke-width="3" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.5;.6;.72;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="430" y="98" fill="#a78bfa" font-size="11" text-anchor="middle">matched on Xspeeria</text>
+<text x="430" y="234" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">Xspeeria holds: ₦0 · $0</text>
+</svg>

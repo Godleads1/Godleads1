@@ -36,6 +36,10 @@ I turn complex operational problems into secure, practical digital products—co
 
 > These initiatives are at different stages of development. I document what is built, what is being tested and what remains planned.
 
+### `./pipeline --watch`
+
+<img src="./assets/pipeline.svg" width="860" alt="Pipeline showing each initiative's stage: banda in pilot; Haus of Zyzy and Shepherd Connect live; Xspeeria, VSURED, Dataplegma and KingdomCare in build; Launch-Ready in planning" />
+
 ### `./ship-log --env=production`
 
 | Status | Project | What shipped |
@@ -46,8 +50,12 @@ I turn complex operational problems into secure, practical digital products—co
 | 🟡 Building | **Xspeeria mobile** | Expo Router + TypeScript app built to the Figma spec; FastAPI backend designed with a 16-phase roadmap |
 | 🟢 Live | **Client web builds** | VSURED, ClassicPro Laundry, AERA residents' association, Solicitors House, a Dataplegma founder portfolio and more — WordPress/Elementor and hand-built HTML |
 
+### `./case-study xspeeria --custody=none`
+
+<img src="./assets/escrow-flow.svg" width="860" alt="Animated diagram: two users match on Xspeeria, both fund a licensed partner bank's escrow, add their own payout accounts, and the bank pays each side. Xspeeria holds no money." />
+
 <details>
-<summary><b><code>./case-study xspeeria</code></b> — money-safe backend design for a regulated FX product</summary>
+<summary><b>Read the engineering notes</b> — money-safe backend design for a regulated FX product</summary>
 
 <br>
 
@@ -77,19 +85,23 @@ I turn complex operational problems into secure, practical digital products—co
 
 </details>
 
-### `./toolbox --mode=learning-by-building`
+### `neofetch --user=godleads1`
 
 ```text
-Backend       Python · FastAPI · Django · REST APIs · SQLAlchemy · Alembic
-Data          PostgreSQL · pgvector · MySQL · data pipelines · openpyxl
-AI            RAG · embeddings · knowledge retrieval · AI agents · Claude Code
-Mobile/Web    Expo Router · React · TypeScript · WordPress · WooCommerce · Elementor
-Payments      Paystack · Flutterwave · escrow-based settlement design
-Identity      Didit KYC · TOTP 2FA · role- and plan-based access control
-Messaging     Resend (email) · WhatsApp bots (Baileys) · Twilio
-Delivery      Git · GitHub Actions · pytest · staging workflows · Replit
-Cloud         AWS fundamentals · Hostinger VPS · Cloudflare DNS · secure deployment patterns
-Leadership    Product strategy · project delivery · governance · compliance docs · partnerships
+   ██████╗   ██╗      godleads1@lagos-ng
+  ██╔════╝  ███║      ─────────────────────────────────────────────
+  ██║  ███╗ ╚██║      Role ....... Founder · Project Leader · Backend & AI
+  ██║   ██║  ██║      Kernel ..... Python 3 · OOP, levelling up daily
+  ╚██████╔╝  ██║      Backend .... FastAPI · Django · SQLAlchemy · Alembic
+   ╚═════╝   ╚═╝      Data ....... PostgreSQL · pgvector · MySQL · pipelines
+                      AI ......... RAG · embeddings · agents · Claude Code
+                      Front ...... Expo Router · React · TypeScript · WordPress
+                      Payments ... Paystack · Flutterwave · escrow design
+                      Identity ... Didit KYC · TOTP 2FA · plan-based access
+                      Messaging .. Resend · WhatsApp bots · Twilio
+                      Ship ....... Git · Actions · pytest · VPS · Cloudflare · AWS
+                      Lead ....... strategy · delivery · governance · partners
+                      Fuel ....... coffee · faith · failing tests (briefly)
 ```
 
 ### `./engineering-principles`
@@ -117,6 +129,22 @@ principles = {
 + 2026-11  Shepherd Connect rolling out to a second church
 + 2026-10  Xspeeria mobile app started: Expo Router + TypeScript, built to Figma
 ```
+
+<details>
+<summary><code>$ history | tail -8</code> &nbsp;🥚</summary>
+
+```bash
+git commit -m "money is Decimal. never float. never again."
+pytest -q                          # green. screenshot. send to the group chat.
+grep -rn "TODO: security" .        # zero results is the only acceptable answer
+python -c "import this"            # simple is better than complex — re-reading, again
+deploy --env=staging && sleep 1 && echo "now break it on purpose"
+cat terms-of-service.md | lawyer --review
+git push origin main               # on a Friday? no.
+echo "build honestly" >> ~/.plan
+```
+
+</details>
 
 ### `./contributions --source=github`
 

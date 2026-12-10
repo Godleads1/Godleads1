@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-labelledby="t d">
+<title id="t">Venture pipeline</title>
+<desc id="d">Stage of each initiative: banda — pilot; Haus of Zyzy — live; Shepherd Connect — live; Xspeeria — build; VSURED — build; Dataplegma — build; KingdomCare — build; Launch-Ready — plan.</desc>
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .reveal{opacity:0;animation:reveal .5s ease-out forwards}
+  @keyframes reveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes flow{to{stroke-dashoffset:-40}}
+  @keyframes pulse{0%,100%{opacity:.8}50%{opacity:1}}
+.grow{opacity:0;animation:reveal .4s ease-out forwards}.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}@keyframes ping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.reveal,.grow{opacity:1}}</style>
+<rect width="860" height="420" rx="18" fill="#050b12"/><rect x="1" y="1" width="858" height="418" rx="17" fill="none" stroke="#1d4059"/><circle cx="30" cy="26" r="5" fill="#fb7185"/><circle cx="48" cy="26" r="5" fill="#fbbf24"/><circle cx="66" cy="26" r="5" fill="#34d399"/><text x="88" y="31" fill="#7896aa" font-size="13">pipeline --watch --all-ventures</text>
+<text x="300" y="66" fill="#a78bfa" font-size="11" text-anchor="middle" letter-spacing="2">PLAN</text>
+<line x1="300" y1="78" x2="300" y2="354" stroke="#17324a" stroke-dasharray="2 5"/>
+<text x="430" y="66" fill="#fbbf24" font-size="11" text-anchor="middle" letter-spacing="2">BUILD</text>
+<line x1="430" y1="78" x2="430" y2="354" stroke="#17324a" stroke-dasharray="2 5"/>
+<text x="560" y="66" fill="#38bdf8" font-size="11" text-anchor="middle" letter-spacing="2">TEST</text>
+<line x1="560" y1="78" x2="560" y2="354" stroke="#17324a" stroke-dasharray="2 5"/>
+<text x="690" y="66" fill="#2dd4bf" font-size="11" text-anchor="middle" letter-spacing="2">PILOT</text>
+<line x1="690" y1="78" x2="690" y2="354" stroke="#17324a" stroke-dasharray="2 5"/>
+<text x="820" y="66" fill="#34d399" font-size="11" text-anchor="middle" letter-spacing="2">LIVE</text>
+<line x1="820" y1="78" x2="820" y2="354" stroke="#17324a" stroke-dasharray="2 5"/>
+<g class="grow" style="animation-delay:0.25s">
+<text x="34" y="100" fill="#e6f1f7" font-size="14" font-weight="700">banda</text>
+<text x="34" y="115" fill="#6f8ca0" font-size="11">business support platform</text>
+<line x1="300" y1="96" x2="820" y2="96" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="96" x2="300" y2="96" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="690" begin="0.45s" dur="1.34s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<circle cx="300" cy="96" r="3" fill="#050b12" stroke="#a78bfa"/>
+<circle cx="430" cy="96" r="3" fill="#050b12" stroke="#fbbf24"/>
+<circle cx="560" cy="96" r="3" fill="#050b12" stroke="#38bdf8"/>
+<g transform="translate(300 96)"><animateTransform attributeName="transform" type="translate" from="300 96" to="690 96" begin="0.45s" dur="1.34s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#2dd4bf" style="animation-delay:1.59s"/><circle r="7" fill="#2dd4bf"/><circle r="3" fill="#050b12"/></g>
+</g>
+<g class="grow" style="animation-delay:0.41s">
+<text x="34" y="134" fill="#e6f1f7" font-size="14" font-weight="700">Haus of Zyzy</text>
+<text x="34" y="149" fill="#6f8ca0" font-size="11">fashion e-commerce</text>
+<line x1="300" y1="130" x2="820" y2="130" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="130" x2="300" y2="130" stroke="#34d399" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="820" begin="0.61s" dur="1.62s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<circle cx="300" cy="130" r="3" fill="#050b12" stroke="#a78bfa"/>
+<circle cx="430" cy="130" r="3" fill="#050b12" stroke="#fbbf24"/>
+<circle cx="560" cy="130" r="3" fill="#050b12" stroke="#38bdf8"/>
+<circle cx="690" cy="130" r="3" fill="#050b12" stroke="#2dd4bf"/>
+<g transform="translate(300 130)"><animateTransform attributeName="transform" type="translate" from="300 130" to="820 130" begin="0.61s" dur="1.62s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#34d399" style="animation-delay:2.03s"/><circle r="7" fill="#34d399"/><circle r="3" fill="#050b12"/></g>
+</g>
+<g class="grow" style="animation-delay:0.57s">
+<text x="34" y="168" fill="#e6f1f7" font-size="14" font-weight="700">Shepherd Connect</text>
+<text x="34" y="183" fill="#6f8ca0" font-size="11">church check-in</text>
+<line x1="300" y1="164" x2="820" y2="164" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="164" x2="300" y2="164" stroke="#34d399" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="820" begin="0.77s" dur="1.62s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<circle cx="300" cy="164" r="3" fill="#050b12" stroke="#a78bfa"/>
+<circle cx="430" cy="164" r="3" fill="#050b12" stroke="#fbbf24"/>
+<circle cx="560" cy="164" r="3" fill="#050b12" stroke="#38bdf8"/>
+<circle cx="690" cy="164" r="3" fill="#050b12" stroke="#2dd4bf"/>
+<g transform="translate(300 164)"><animateTransform attributeName="transform" type="translate" from="300 164" to="820 164" begin="0.77s" dur="1.62s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#34d399" style="animation-delay:2.19s"/><circle r="7" fill="#34d399"/><circle r="3" fill="#050b12"/></g>
+</g>
+<g class="grow" style="animation-delay:0.73s">
+<text x="34" y="202" fill="#e6f1f7" font-size="14" font-weight="700">Xspeeria</text>
+<text x="34" y="217" fill="#6f8ca0" font-size="11">cross-border FX infra</text>
+<line x1="300" y1="198" x2="820" y2="198" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="198" x2="300" y2="198" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="430" begin="0.93s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<circle cx="300" cy="198" r="3" fill="#050b12" stroke="#a78bfa"/>
+<g transform="translate(300 198)"><animateTransform attributeName="transform" type="translate" from="300 198" to="430 198" begin="0.93s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#fbbf24" style="animation-delay:1.51s"/><circle r="7" fill="#fbbf24"/><circle r="3" fill="#050b12"/></g>
+</g>
+<g class="grow" style="animation-delay:0.89s">
+<text x="34" y="236" fill="#e6f1f7" font-size="14" font-weight="700">VSURED</text>
+<text x="34" y="251" fill="#6f8ca0" font-size="11">visitor management</text>
+<line x1="300" y1="232" x2="820" y2="232" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="232" x2="300" y2="232" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="430" begin="1.09s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<circle cx="300" cy="232" r="3" fill="#050b12" stroke="#a78bfa"/>
+<g transform="translate(300 232)"><animateTransform attributeName="transform" type="translate" from="300 232" to="430 232" begin="1.09s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#fbbf24" style="animation-delay:1.67s"/><circle r="7" fill="#fbbf24"/><circle r="3" fill="#050b12"/></g>
+</g>
+<g class="grow" style="animation-delay:1.05s">
+<text x="34" y="270" fill="#e6f1f7" font-size="14" font-weight="700">Dataplegma</text>
+<text x="34" y="285" fill="#6f8ca0" font-size="11">enterprise data + AI</text>
+<line x1="300" y1="266" x2="820" y2="266" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="266" x2="300" y2="266" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="430" begin="1.25s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<circle cx="300" cy="266" r="3" fill="#050b12" stroke="#a78bfa"/>
+<g transform="translate(300 266)"><animateTransform attributeName="transform" type="translate" from="300 266" to="430 266" begin="1.25s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#fbbf24" style="animation-delay:1.83s"/><circle r="7" fill="#fbbf24"/><circle r="3" fill="#050b12"/></g>
+</g>
+<g class="grow" style="animation-delay:1.21s">
+<text x="34" y="304" fill="#e6f1f7" font-size="14" font-weight="700">KingdomCare</text>
+<text x="34" y="319" fill="#6f8ca0" font-size="11">multi-church platform</text>
+<line x1="300" y1="300" x2="820" y2="300" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="300" x2="300" y2="300" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="430" begin="1.41s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<circle cx="300" cy="300" r="3" fill="#050b12" stroke="#a78bfa"/>
+<g transform="translate(300 300)"><animateTransform attributeName="transform" type="translate" from="300 300" to="430 300" begin="1.41s" dur="0.78s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#fbbf24" style="animation-delay:1.99s"/><circle r="7" fill="#fbbf24"/><circle r="3" fill="#050b12"/></g>
+</g>
+<g class="grow" style="animation-delay:1.37s">
+<text x="34" y="338" fill="#e6f1f7" font-size="14" font-weight="700">Launch-Ready</text>
+<text x="34" y="353" fill="#6f8ca0" font-size="11">builder's kit</text>
+<line x1="300" y1="334" x2="820" y2="334" stroke="#13212d" stroke-width="4" stroke-linecap="round"/>
+<line x1="300" y1="334" x2="300" y2="334" stroke="#a78bfa" stroke-width="4" stroke-linecap="round" opacity=".55"><animate attributeName="x2" from="300" to="300" begin="1.57s" dur="0.50s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></line>
+<g transform="translate(300 334)"><animateTransform attributeName="transform" type="translate" from="300 334" to="300 334" begin="1.57s" dur="0.50s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><circle class="ping" r="7" fill="#a78bfa" style="animation-delay:1.87s"/><circle r="7" fill="#a78bfa"/><circle r="3" fill="#050b12"/></g>
+</g>
+<text class="reveal" style="animation-delay:2.2s" x="34" y="398" fill="#5eead4" font-size="12"># honest status: shipped means shipped; everything else says where it really is</text>
+</svg>
