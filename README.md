@@ -8,7 +8,7 @@
 
 I turn complex operational problems into secure, practical digital products—connecting business strategy, project delivery, data infrastructure, backend engineering and applied AI.
 
-[LinkedIn](https://www.linkedin.com/in/egbuchulamchinedu/) · [Vsured](https://vsured.com/) · [Email](mailto:egbuchulamchinedu9@gmail.com) · [Xspeeria](https://xspeeria.com/) ·  [Yemsays Properties](https://yemsaysproperties.com/) ·  [Softnationhomes](https://softnationhomes.com/)
+[LinkedIn](https://www.linkedin.com/in/egbuchulamchinedu/) · [Vsured](https://vsured.com/) · [Email](mailto:egbuchulamchinedu9@gmail.com) · [Xspeeria](https://xspeeria.com/) · [banda](https://bandaessentials.com/) · [Yemsays Properties](https://yemsaysproperties.com/) · [Softnationhomes](https://softnationhomes.com/) · [Haus of Zyzy](https://hausofzyzy.com/)
 
 </div>
 
@@ -16,9 +16,9 @@ I turn complex operational problems into secure, practical digital products—co
 
 ### `./current-mission`
 
-- Building secure, trustworthy systems across **enterprise AI, fintech and access technology**
-- Learning and applying **Python backend engineering** and **AI engineering**
-- Working with **FastAPI, PostgreSQL, pgvector, Alembic, Git/GitHub and automated testing**
+- Building secure, trustworthy systems across **enterprise AI, fintech, business services and access technology**
+- Learning and applying **Python backend engineering** and **AI engineering**, studying Python OOP end to end on a live production codebase
+- Working with **FastAPI, Django, PostgreSQL, pgvector, Alembic, Git/GitHub and automated testing**
 - Growing from project leadership into a hands-on **technical founder-operator**
 - Focused on evidence: working software, tests, secure configuration and measurable outcomes
 
@@ -28,20 +28,68 @@ I turn complex operational problems into secure, practical digital products—co
 |---|---|---|
 | **Dataplegma** | Secure enterprise data infrastructure and proactive intelligence | Data strategy · autonomous AI · trusted systems |
 | **VSURED** | Visitor management and AI-assisted customer support | Product leadership · backend delivery · security |
-| **Xspeeria** | Cross-border financial infrastructure, starting with Nigeria–UK | Strategy · product · partnerships · governance |
+| **Xspeeria** | Cross-border FX infrastructure for licensed partner banks, starting with Nigeria ⇄ UK / US / Canada | Strategy · product · backend design · governance |
+| **banda (B & A Essentials)** | Human-delivered business support platform for founders in Nigeria and abroad | Full-stack build · payments · access control · ops |
 | **KingdomCare** | Secure multi-church community-management platform | Platform vision · multi-tenant design · delivery |
+| **Shepherd Connect** | Children's check-in for churches, with WhatsApp notifications to parents | Build · deployment · multi-church rollout |
+| **Launch-Ready** | A Python-first kit for building, paying, securing and shipping apps in Nigeria | Curriculum · PDFs · video lessons *(planned)* |
 
 > These initiatives are at different stages of development. I document what is built, what is being tested and what remains planned.
+
+### `./ship-log --env=production`
+
+| Status | Project | What shipped |
+|---|---|---|
+| 🟢 Live · pilot | [**banda**](https://bandaessentials.com/) | Django platform on a Hostinger VPS behind Cloudflare; plan-gated services; Paystack + Flutterwave (both business-verified); founders pilot opened Dec 2026 |
+| 🟢 Live | [**Haus of Zyzy**](https://hausofzyzy.com/) | Custom WordPress theme + WooCommerce for a ready-to-wear fashion brand; Paystack for naira, Flutterwave for dollars |
+| 🟢 In use | **Shepherd Connect** | Church check-in app with a WhatsApp bot; GitHub → Replit deploy flow; second church onboarding |
+| 🟡 Building | **Xspeeria mobile** | Expo Router + TypeScript app built to the Figma spec; FastAPI backend designed with a 16-phase roadmap |
+| 🟢 Live | **Client web builds** | VSURED, ClassicPro Laundry, AERA residents' association, Solicitors House, a Dataplegma founder portfolio and more — WordPress/Elementor and hand-built HTML |
+
+<details>
+<summary><b><code>./case-study xspeeria</code></b> — money-safe backend design for a regulated FX product</summary>
+
+<br>
+
+- **No money held by the platform** — trades settle through partner-bank escrow; payouts go straight from escrow to each user's own accounts
+- **Decimal-only money** with **round-half-to-even**, and a **transaction state machine** with timed windows (5-minute funding, 30-minute payout selection)
+- **Partial fills**: one request can be matched against several offers, each trade tracked on its own
+- **KYC per country** via Didit — ID, liveness, face match, sanctions/PEP and age checks; one verified account per person
+- **Payout account numbers encrypted at rest**, only the last four digits ever shown
+- **Corridors as switches**: a Super Admin turns currencies on or off; legally uncleared corridors stay locked in code as well
+- **Compliance-driven architecture** — data-localisation rules shaped hosting (AWS, Lagos), and regulatory changes moved the model to *technology provider for licensed banks*
+- Governance & compliance document suite generated programmatically from shared Node.js libraries
+
+</details>
+
+<details>
+<summary><b><code>./case-study banda</code></b> — access control and trust in a service platform</summary>
+
+<br>
+
+- **Plan-based authorization**: Starter, Growth and Dedicated tiers; locked services are visible with an upgrade path, never reachable
+- **Staff security**: authenticator-app 2FA (no SMS/email codes), invitation links that expire in 30 minutes, protected super-admin accounts
+- **Client–staff chat anonymity** so work stays on-platform, with full super-admin audit access
+- **Region-aware pricing**: naira plans for Africa, USD plans for international clients, live-rate conversion and pass-through third-party fees
+- **Pay-before-access onboarding**, no silent auto-renewals, reminder 3 days before expiry and a 5-business-day grace period
+- **Multi-channel notifications** (in-app, email, SMS, WhatsApp) when a request needs client input
+- Terms, Privacy, Cookies and incident-response plan put through legal review before launch
+
+</details>
 
 ### `./toolbox --mode=learning-by-building`
 
 ```text
-Backend       Python · FastAPI · REST APIs · SQLAlchemy · Alembic
-Data          PostgreSQL · pgvector · MySQL · data pipelines
-AI            RAG · embeddings · knowledge retrieval · AI agents
-Delivery      Git · GitHub Actions · pytest · staging workflows
-Cloud         AWS fundamentals · secure deployment patterns
-Leadership    Product strategy · project delivery · governance · partnerships
+Backend       Python · FastAPI · Django · REST APIs · SQLAlchemy · Alembic
+Data          PostgreSQL · pgvector · MySQL · data pipelines · openpyxl
+AI            RAG · embeddings · knowledge retrieval · AI agents · Claude Code
+Mobile/Web    Expo Router · React · TypeScript · WordPress · WooCommerce · Elementor
+Payments      Paystack · Flutterwave · escrow-based settlement design
+Identity      Didit KYC · TOTP 2FA · role- and plan-based access control
+Messaging     Resend (email) · WhatsApp bots (Baileys) · Twilio
+Delivery      Git · GitHub Actions · pytest · staging workflows · Replit
+Cloud         AWS fundamentals · Hostinger VPS · Cloudflare DNS · secure deployment patterns
+Leadership    Product strategy · project delivery · governance · compliance docs · partnerships
 ```
 
 ### `./engineering-principles`
@@ -51,9 +99,23 @@ principles = {
     "security": "designed in, tested, and evidenced",
     "delivery": "small milestones with clear acceptance criteria",
     "data": "trusted, governed, and controlled by its owner",
+    "money": "Decimal only, never floats; every state change is explicit",
     "ai": "grounded, auditable, and connected to real outcomes",
+    "code": "think first, keep it simple, change only what the task needs",
     "growth": "learn deeply, build honestly, improve continuously",
 }
+```
+
+### `./changelog --since=2026-10`
+
+```diff
++ 2026-12  banda founders pilot opened · Paystack & Flutterwave verified
++ 2026-12  Xspeeria repositioned as technology provider to licensed dealer banks
++ 2026-12  Haus of Zyzy live with dual-currency checkout
++ 2026-11  banda deployed: Django on VPS, Cloudflare DNS, legal pages reviewed
++ 2026-11  Xspeeria corridors expanded: UK, US, Canada, EUR + 11 African markets (feature-flagged)
++ 2026-11  Shepherd Connect rolling out to a second church
++ 2026-10  Xspeeria mobile app started: Expo Router + TypeScript, built to Figma
 ```
 
 ### `./contributions --source=github`
@@ -66,7 +128,7 @@ principles = {
 
 <div align="center">
 
-**Open to conversations about backend engineering, applied AI, fintech infrastructure, secure digital products and technical project delivery.**
+**Open to conversations about backend engineering, solutions engineering, applied AI, fintech infrastructure, secure digital products and technical project delivery.**
 
 `Lagos, Nigeria · building systems that earn trust`
 
